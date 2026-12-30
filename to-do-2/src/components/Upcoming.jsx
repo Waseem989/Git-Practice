@@ -1,8 +1,14 @@
-const Upcoming = () => {
+import TaskList from './TaskList'
+
+function Upcoming({ tasks, onToggleTask, onDeleteTask }) {
   return (
-    <div>
-      upcoming
-    </div>
+    <TaskList
+      title="Upcoming tasks"
+      description="Your tasks scheduled for the days ahead."
+      tasks={tasks}
+      onToggleTask={onToggleTask}
+      onDeleteTask={onDeleteTask}
+    />
   )
 }
 

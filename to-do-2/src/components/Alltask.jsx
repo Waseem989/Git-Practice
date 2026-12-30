@@ -1,10 +1,14 @@
-const Alltask = () => {
+import TaskList from './TaskList'
+
+function Alltask({ tasks, onToggleTask, onDeleteTask }) {
   return (
-    <div>
-      all task
-      
-      
-    </div>
+    <TaskList
+      title="All tasks"
+      description="Every task you’ve added, all in one place."
+      tasks={tasks}
+      onToggleTask={onToggleTask}
+      onDeleteTask={onDeleteTask}
+    />
   )
 }
 
