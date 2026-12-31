@@ -8,6 +8,19 @@ const eventList = [
   { name: 'onMouseDown', description: 'Fires when a mouse button is pressed.', demo: 'mouseDown' },
   { name: 'onMouseUp', description: 'Fires when a mouse button is released.', demo: 'mouseUp' },
   { name: 'onMouseMove', description: 'Fires as the pointer moves over the area.', demo: 'mouseMove' },
+  { name: 'onContextMenu', description: 'Fires when you right-click the button.', demo: 'contextMenu' },
+  { name: 'onKeyDown', description: 'Fires when you press a key while focused.', demo: 'keyDown' },
+  { name: 'onKeyUp', description: 'Fires when you release a key while focused.', demo: 'keyUp' },
+  { name: 'onFocus', description: 'Fires when the input receives focus.', demo: 'focus' },
+  { name: 'onBlur', description: 'Fires when the input loses focus.', demo: 'blur' },
+  { name: 'onChange', description: 'Fires when you change the input value.', demo: 'change' },
+  { name: 'onInput', description: 'Fires as you type into the input.', demo: 'input' },
+  { name: 'onSubmit', description: 'Fires when you submit the form.', demo: 'submit' },
+  { name: 'onCopy', description: 'Select and copy the text in the field.', demo: 'copy' },
+  { name: 'onCut', description: 'Select and cut the text in the field.', demo: 'cut' },
+  { name: 'onPaste', description: 'Paste text into the field.', demo: 'paste' },
+  { name: 'onDragStart', description: 'Drag the item into the drop area.', demo: 'drag' },
+  { name: 'onDrop', description: 'Drop the draggable item in the area.', demo: 'drop' },
 
 ]
 
