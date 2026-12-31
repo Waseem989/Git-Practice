@@ -21,7 +21,12 @@ const eventList = [
   { name: 'onPaste', description: 'Paste text into the field.', demo: 'paste' },
   { name: 'onDragStart', description: 'Drag the item into the drop area.', demo: 'drag' },
   { name: 'onDrop', description: 'Drop the draggable item in the area.', demo: 'drop' },
-
+  { name: 'onPointerDown', description: 'Press the button with a mouse, pen, or touch.', demo: 'pointerDown' },
+  { name: 'onPointerUp', description: 'Release the mouse, pen, or touch.', demo: 'pointerUp' },
+  { name: 'onTouchStart', description: 'Touch the button on a touch screen.', demo: 'touchStart' },
+  { name: 'onTouchEnd', description: 'Lift your finger from the button.', demo: 'touchEnd' },
+  { name: 'onWheel', description: 'Scroll the wheel over the area.', demo: 'wheel' },
+  { name: 'onScroll', description: 'Scroll inside the small scroll area.', demo: 'scroll' },
 ]
 
 const buttonClass =
